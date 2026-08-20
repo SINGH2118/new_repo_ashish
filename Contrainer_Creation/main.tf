@@ -6,6 +6,10 @@ resource "azurerm_resource_group" "rg" {
     location = "central India"
 }
 
+resource "azurerm_resource_group" "rg1" {
+    name = var.rgs2
+    location = "central India"
+}
 resource "azurerm_storage_account" "storage" {
     depends_on = [azurerm_resource_group.rg]
     name = var.stg2
